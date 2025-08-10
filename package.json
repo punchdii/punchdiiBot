@@ -1,0 +1,28 @@
+{
+  "name": "punchdiiapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/bot.js",
+  "scripts": {
+    "test": "node src/bot.js"
+  },
+  "keywords": [],
+  "author": "punchdii",
+  "license": "ISC",
+  "dependencies": {
+    "@azure/msal-node": "^3.7.0",
+    "@discordjs/rest": "^2.5.1",
+    "@google/generative-ai": "^0.24.1",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "chalk": "^4.1.2",
+    "discord-api-types": "^0.38.17",
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1",
+    "google-auth-library": "^10.2.1",
+    "googleapis": "^155.0.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "eslint": "^9.33.0"
+  }
+}
