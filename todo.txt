@@ -15,3 +15,8 @@ Ask at end of day how many are done, checklist
 Wns of week summary
 Habit tracker
 Remind things i dsint do weel last week at beginging of the week
+
+
+Render: 
+make ci cd pipeline 
+add http health check path
