@@ -1,7 +1,10 @@
 require("dotenv").config();
+require('./webServer');
 const {token} = process.env;
 const {Client, Collection, GatewayIntentBits} = require('discord.js');
 const fs = require('fs');
+
+
 
 const client = new Client({
     intents: [
@@ -13,6 +16,8 @@ const client = new Client({
 });
 client.commands = new Collection();
 client.commandArray = [];
+
+global.client = client;
 
 const functionFolders = fs.readdirSync('./src/functions');
 for (const folder of functionFolders) {
