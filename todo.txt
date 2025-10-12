@@ -1,0 +1,17 @@
+schedule evenets in google calander
+refactor: event schedule and evetn reminder pulling
+
+host discord bot 
+
+bot determines if its a task or event, if task, bot ask how many hours of work
+ask at the end of the day if i did it or not, if not reschedule it to future(future gets more packed)
+
+
+
+bot: read emial suggest ppssible calander event
+Ask if modofy required
+If big homework, automatically split it to days that are more empty
+Ask at end of day how many are done, checklist
+Wns of week summary
+Habit tracker
+Remind things i dsint do weel last week at beginging of the week
